@@ -1,0 +1,44 @@
+.threeCard {
+  position: relative;
+  height: 220px;
+  border-radius: var(--radius);
+  border: 1px solid var(--stroke);
+  overflow: hidden;
+  background: radial-gradient(600px 240px at 20% 15%, rgba(110, 231, 255, 0.14), transparent 55%),
+    radial-gradient(520px 220px at 85% 25%, rgba(167, 139, 250, 0.16), transparent 55%),
+    rgba(255, 255, 255, 0.03);
+  box-shadow: var(--shadow);
+}
+
+.threeCard canvas {
+  display: block;
+}
+
+.threeOverlay {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  right: 14px;
+  padding: 12px 12px;
+  border-radius: 16px;
+  border: 1px solid var(--stroke2);
+  background: rgba(10, 12, 20, 0.55);
+  backdrop-filter: blur(14px);
+}
+
+html[data-theme="light"] .threeOverlay {
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.threeTitle {
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.threeSub {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
